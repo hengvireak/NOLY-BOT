@@ -10,8 +10,8 @@ const client = new Client({
 
 // CHANGE THESE SETTINGS
 const TOKEN = process.env.DISCORD_TOKEN;
-const WELCOME_CHANNEL_ID = 'YOUR_WELCOME_CHANNEL_ID';
-const AUTO_ROLE_ID = 'YOUR_AUTO_ROLE_ID';
+const WELCOME_CHANNEL_ID = '1587159653639393400';
+const AUTO_ROLE_ID = '1347322898595188778';
 
 client.once('ready', () => {
   console.log(`${client.user.tag} is online!`);
